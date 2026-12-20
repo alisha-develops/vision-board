@@ -78,8 +78,8 @@ async function loadSongs() {
     });
 }
 
-// playRandomMusic();
-// loadSongs();
+playRandomMusic();
+loadSongs();
 
 const genpalette = document.getElementById("generatepalette");
 

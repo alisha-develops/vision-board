@@ -1,4 +1,4 @@
-# vision board!!
+# vision board!! [jump to update](#update)
 this is a vision board where you can drag things around, write on them, draw, add shapes, and just build out a little visual space of whatever you are into at the moment. right now there is only custom board that funtions, whic is meant to feel more like a digital corkboard you can mess with freely. i have a templates card as well but that is something i plan to ship as an update! everything from the background to the borders to the text styling is customizable.
 
 i also built a couple of small APIs during the development of this project, of my own to power the fun extras, like a color palette generator and a music player that pulls from my own song list:
@@ -35,3 +35,21 @@ and then there's a color palette generator that pulls a themed palette from one 
   </tr>
 </table>
 right now the "new board" button in the toolbar doesn't do anything and that's intentional, not a bug. it's a placeholder for a proper drafts and editor system im planning to build next, where boards will actually save and you'll be able to switch between multiple ones instead of just working on whatever's currently open. alongside that, i want to add auto save so nothing gets lost if you switch tabs or close the window without thinking about it, plus keyboard shortcuts for the tools people reach for most, and eventually some starter templates so the board doesn't always have to begin completely blank.
+
+## update!
+
+this is an older project. i mostly worked on it back in july, and it was shipped to horizons before, but with limitations. the hours i logged back then were already approved, and the **8.5 hours** logged in this update are new hours from the work im shipping now.
+
+back then i was planning to have four templates in total, but i only managed to finish one, so that's the one in this update. also ai was used for some fixations/improvement in code.
+
+the new thing in this update is one new template. the board works overall like you place your pictures into the boxes on the template, add text and a single letter and add stickers that you can rotate and delete if you don't want them anymore. the new template also has my own api linked for the color palette.
+
+template 1 preview
+
+<img src="https://res.cloudinary.com/rnrpiqkl/image/upload/v1797791942/template_1.jpg" width="600" alt="the first template with photo boxes, text, and stickers placed on it">
+
+two things don't work yet. the border style button doesn't do anything and it cant get exported as of now. 
+
+![the border style button and the export button, which don't work yet](https://res.cloudinary.com/rnrpiqkl/image/upload/v1797791781/npn_functioning_buttons.jpg)
+
+i'll probably fix these in a later update, but im tired of this project right now, so it stays like this for the moment.
