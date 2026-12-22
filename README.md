@@ -52,4 +52,4 @@ template 1 preview
 
 ![the border style button ](https://res.cloudinary.com/rnrpiqkl/image/upload/v1797791781/npn_functioning_buttons.jpg)
 
-i'll probably fix it and a buncha other stuff in a later update, but im tired of this project right now, so it stays like this for the moment. and i do not plan to work on this for a next good while. because ive learned enough frontend and this was in building mode when i was not used to do fronted so yeah!
+i'll probably fix it and a buncha other stuff in a later update, but im tired of this project right now, so it stays like this for the moment. and i do not plan to work on this for a next good while. because ive learned enough frontend and this was in building mode when i was still learning fronted so yeah!
