@@ -38,7 +38,7 @@ right now the "new board" button in the toolbar doesn't do anything and that's i
 
 ## update!
 
-this is an older project. i mostly worked on it back in july, and it was shipped to horizons before, but with limitations. the hours i logged back then were already approved, and the **8.5 hours** logged in this update are new hours from the work im shipping now.
+this is an older project. i mostly worked on it back in july, and it was shipped to horizons before, but with limitations. the hours i logged back then were already approved, and the **9.1 hours** logged in this update are new hours from the work im shipping now.
 
 back then i was planning to have four templates in total, but i only managed to finish one, so that's the one in this update. also ai was used for some fixations/improvement in code.
 
