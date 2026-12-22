@@ -18,11 +18,10 @@ templateBoxes.forEach((box) => {
         const reader = new FileReader();
 
         reader.onload = (loadEvent) => {
-            const img = document.createElement("img");
-            img.src = loadEvent.target.result;
-
             hint.style.display = "none";
-            box.appendChild(img);
+            box.style.backgroundImage = "url(" + loadEvent.target.result + ")";
+            box.style.backgroundSize = "cover";
+            box.style.backgroundPosition = "center";
         };
 
         reader.readAsDataURL(file);
@@ -187,6 +186,32 @@ document.querySelectorAll(".templatetool").forEach((toolButton) => {
 
         if (action === "addtext") {
             createTextBlock();
+        }
+
+        if (action === "export") {
+            html2canvas(templateBoard1, {
+                scale: 3,
+                ignoreElements: (el) => {
+                    if (el.classList.contains("deletehandle")) {
+                        return true;
+                    }
+
+                    if (el.classList.contains("rotatehandle")) {
+                        return true;
+                    }
+
+                    if (el.classList.contains("tileresizehandle")) {
+                        return true;
+                    }
+
+                    return false;
+                }
+            }).then((canvas) => {
+                const link = document.createElement("a");
+                link.download = "visionboard-template.png";
+                link.href = canvas.toDataURL();
+                link.click();
+            });
         }
     });
 });
