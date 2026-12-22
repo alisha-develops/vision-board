@@ -48,8 +48,8 @@ template 1 preview
 
 <img src="https://res.cloudinary.com/rnrpiqkl/image/upload/v1797791942/template_1.jpg" width="600" alt="the first template with photo boxes, text, and stickers placed on it">
 
-two things don't work yet. the border style button doesn't do anything and it cant get exported as of now. 
+1 thing doesnt work yet. the border style button above export one doesn't do anything as of now. 
 
-![the border style button and the export button, which don't work yet](https://res.cloudinary.com/rnrpiqkl/image/upload/v1797791781/npn_functioning_buttons.jpg)
+![the border style button ](https://res.cloudinary.com/rnrpiqkl/image/upload/v1797791781/npn_functioning_buttons.jpg)
 
-i'll probably fix these in a later update, but im tired of this project right now, so it stays like this for the moment.
+i'll probably fix it and a buncha other stuff in a later update, but im tired of this project right now, so it stays like this for the moment. and i do not plan to work on this for a next good while. because ive learned enough frontend and this was in building mode when i was not used to do fronted so yeah!
